@@ -26,11 +26,13 @@ While this repository is set up in a way so that you can always search for icons
    - Go to **Edit** > **Project Settings**.  
    - Under **Tools** (in the left sidebar), select **UnityEditorIconScraper**.
 
-2. **Adjust Settings**  
+2. **Adjust Settings** 
+   - **Max Icon Width**: Maximum pixel width of small icons for readme generation.  
    - **Original Icons Output Path**: Folder where full-sized icons will be exported (e.g., `Icons/Original`).  
    - **Small Icons Output Path**: Folder where reduced-size icons will be exported (e.g., `Icons/Small`).  
    - **README Output Path**: Folder (or path) for the generated README file.  
-   - **pngquant Arguments**: Command-line flags for PNG compression (optional).  
+   - **pngquant Arguments**: Command-line flags for PNG compression (optional).
+   - **pngquant Exe Path**: Absolute or relative path to pngquant.exe.
    - **Template GUIDs**: GUID references to your custom README and icon partial templates.
 
 ---
