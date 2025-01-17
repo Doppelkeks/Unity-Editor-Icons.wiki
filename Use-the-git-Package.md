@@ -15,9 +15,6 @@ While this repository is set up in a way so that you can always search for icons
      ```  
    - Unity will fetch and install the package automatically.
 
-2. **Check the Import**  
-   - Once installed, you should see a **`UnityEditorIconScraper`** folder (or package entry) in your **Project** window.
-
 ---
 
 ## Configuration
