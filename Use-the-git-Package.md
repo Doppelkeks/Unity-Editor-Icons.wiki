@@ -11,7 +11,7 @@ While this repository is set up in a way so that you can always search for icons
    - Click the **+** button and select **“Add package from git URL...”**.  
    - Paste in the repository URL:  
      ```
-     https://github.com/Doppelkeks/UnityEditorIconScraper.git
+     https://github.com/Doppelkeks/Unity-Editor-Icons.git
      ```  
    - Unity will fetch and install the package automatically.
 
